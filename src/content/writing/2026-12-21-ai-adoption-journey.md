@@ -8,7 +8,7 @@ tags:
   - change-management
   - internal-sharing
   - workplace-culture
-draft: true
+draft: false
 featured: false
 newsletterSent: false
 ---
@@ -38,7 +38,7 @@ tags:
   - change-management
   - internal-sharing
   - workplace-culture
-draft: true
+draft: false
 featured: false
 newsletterSent: false
 ---
